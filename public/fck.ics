@@ -10,36 +10,18 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:46e565284c0969e564177921b6487d7c76c12cad@fck-kalender
-DTSTAMP:20261214T234702Z
-DTSTART:20261217T200000Z
-DTEND:20261217T220000Z
-SUMMARY:Universitatea Craiova vs. F.C. København (UEFA Conference League)
-DESCRIPTION:Hjemmehold: Universitatea Craiova\nUdehold: F.C. København\nTu
- rnering: UEFA Conference League\nSpillested: Ion Oblemenco Stadium\nTV: Di
- sney+\nKampinfo: https://fck.dk/kamp/17-12-26/universitatea-craiova-fc-kob
- enhavn
-URL:https://fck.dk/kamp/17-12-26/universitatea-craiova-fc-kobenhavn
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-CATEGORIES:UEFA Conference League
-LOCATION:Ion Oblemenco Stadium
-END:VEVENT
-BEGIN:VEVENT
 UID:61b39def783f05dbd78406a1d3635a3fd93fe51f@fck-kalender
-DTSTAMP:20261214T234702Z
-DTSTART:20270221T140000Z
-DTEND:20270221T160000Z
-SUMMARY:F.C. København vs. Viborg FF (3F Superliga) [tidspunkt ikke bekræ
- ftet]
+DTSTAMP:20261221T134413Z
+DTSTART:20270221T170000Z
+DTEND:20270221T190000Z
+SUMMARY:F.C. København vs. Viborg FF (3F Superliga)
 DESCRIPTION:Hjemmehold: F.C. København\nUdehold: Viborg FF\nTurnering: 3F 
- Superliga\nSpillested: Parken - connected by 3\nTV: Ikke oplyst\nOBS: kamp
- tidspunktet er ikke bekræftet. 15:00 er en pladsholder.\nHusk at frigive 
- billet senest 36 timer før kampstart.\nKampinfo: https://fck.dk/kamp/21-0
- 2-27/fc-kobenhavn-viborg-ff
+ Superliga\nSpillested: Parken - connected by 3\nTV: TV3+ / Viaplay\nHusk a
+ t frigive billet senest 36 timer før kampstart.\nKampinfo: https://fck.dk
+ /kamp/21-02-27/fc-kobenhavn-viborg-ff
 URL:https://fck.dk/kamp/21-02-27/fc-kobenhavn-viborg-ff
 TRANSP:OPAQUE
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CATEGORIES:3F Superliga
 LOCATION:Parken - connected by 3
 BEGIN:VALARM
@@ -50,35 +32,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4a3481f4fd405b0cdd49e16e7fe90cab0fb4c7b2@fck-kalender
-DTSTAMP:20261214T234702Z
-DTSTART:20270228T140000Z
-DTEND:20270228T160000Z
-SUMMARY:AGF vs. F.C. København (3F Superliga) [tidspunkt ikke bekræftet]
+DTSTAMP:20261221T134413Z
+DTSTART:20270228T170000Z
+DTEND:20270228T190000Z
+SUMMARY:AGF vs. F.C. København (3F Superliga)
 DESCRIPTION:Hjemmehold: AGF\nUdehold: F.C. København\nTurnering: 3F Superl
- iga\nSpillested: Ceres Park Vejlby\nTV: Ikke oplyst\nOBS: kamptidspunktet 
- er ikke bekræftet. 15:00 er en pladsholder.\nKampinfo: https://fck.dk/kam
- p/28-02-27/agf-fc-kobenhavn
+ iga\nSpillested: Ceres Park Vejlby\nTV: TV3+ / Viaplay\nKampinfo: https://
+ fck.dk/kamp/28-02-27/agf-fc-kobenhavn
 URL:https://fck.dk/kamp/28-02-27/agf-fc-kobenhavn
 TRANSP:OPAQUE
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CATEGORIES:3F Superliga
 LOCATION:Ceres Park Vejlby
 END:VEVENT
 BEGIN:VEVENT
 UID:925f1bcee386e5ffabd40b0fd7d1f0391bf04ed7@fck-kalender
-DTSTAMP:20261214T234702Z
-DTSTART:20270307T140000Z
-DTEND:20270307T160000Z
-SUMMARY:F.C. København vs. Randers FC (3F Superliga) [tidspunkt ikke bekr
- æftet]
+DTSTAMP:20261221T134413Z
+DTSTART:20270307T150000Z
+DTEND:20270307T170000Z
+SUMMARY:F.C. København vs. Randers FC (3F Superliga)
 DESCRIPTION:Hjemmehold: F.C. København\nUdehold: Randers FC\nTurnering: 3F
-  Superliga\nSpillested: Parken - connected by 3\nTV: Ikke oplyst\nOBS: kam
- ptidspunktet er ikke bekræftet. 15:00 er en pladsholder.\nHusk at frigive
-  billet senest 36 timer før kampstart.\nKampinfo: https://fck.dk/kamp/07-
- 03-27/fc-kobenhavn-randers-fc
+  Superliga\nSpillested: Parken - connected by 3\nTV: TV2 Sport X / TV2 Pla
+ y\nHusk at frigive billet senest 36 timer før kampstart.\nKampinfo: https
+ ://fck.dk/kamp/07-03-27/fc-kobenhavn-randers-fc
 URL:https://fck.dk/kamp/07-03-27/fc-kobenhavn-randers-fc
 TRANSP:OPAQUE
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CATEGORIES:3F Superliga
 LOCATION:Parken - connected by 3
 BEGIN:VALARM
@@ -89,19 +68,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ea7112e7034ba61d5563e1764a5004c36d81e027@fck-kalender
-DTSTAMP:20261214T234702Z
-DTSTART:20270314T140000Z
-DTEND:20270314T160000Z
-SUMMARY:F.C. København vs. Silkeborg IF (3F Superliga) [tidspunkt ikke bek
- ræftet]
+DTSTAMP:20261221T134413Z
+DTSTART:20270314T170000Z
+DTEND:20270314T190000Z
+SUMMARY:F.C. København vs. Silkeborg IF (3F Superliga)
 DESCRIPTION:Hjemmehold: F.C. København\nUdehold: Silkeborg IF\nTurnering: 
- 3F Superliga\nSpillested: Parken - connected by 3\nTV: Ikke oplyst\nOBS: k
- amptidspunktet er ikke bekræftet. 15:00 er en pladsholder.\nHusk at frigi
- ve billet senest 36 timer før kampstart.\nKampinfo: https://fck.dk/kamp/1
- 4-03-27/fc-kobenhavn-silkeborg-if
+ 3F Superliga\nSpillested: Parken - connected by 3\nTV: TV3+ / Viaplay\nHus
+ k at frigive billet senest 36 timer før kampstart.\nKampinfo: https://fck
+ .dk/kamp/14-03-27/fc-kobenhavn-silkeborg-if
 URL:https://fck.dk/kamp/14-03-27/fc-kobenhavn-silkeborg-if
 TRANSP:OPAQUE
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CATEGORIES:3F Superliga
 LOCATION:Parken - connected by 3
 BEGIN:VALARM
@@ -112,18 +89,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:37ef1802e2a09142d201977fa4ef7a91e4b56cfd@fck-kalender
-DTSTAMP:20261214T234702Z
-DTSTART:20270321T140000Z
-DTEND:20270321T160000Z
-SUMMARY:Lyngby Boldklub vs. F.C. København (3F Superliga) [tidspunkt ikke 
- bekræftet]
+DTSTAMP:20261221T134413Z
+DTSTART:20270321T150000Z
+DTEND:20270321T170000Z
+SUMMARY:Lyngby Boldklub vs. F.C. København (3F Superliga)
 DESCRIPTION:Hjemmehold: Lyngby Boldklub\nUdehold: F.C. København\nTurnerin
- g: 3F Superliga\nSpillested: Lyngby Stadion\nTV: Ikke oplyst\nOBS: kamptid
- spunktet er ikke bekræftet. 15:00 er en pladsholder.\nKampinfo: https://f
- ck.dk/kamp/21-03-27/lyngby-boldklub-fc-kobenhavn
+ g: 3F Superliga\nSpillested: Lyngby Stadion\nTV: Ikke oplyst\nKampinfo: ht
+ tps://fck.dk/kamp/21-03-27/lyngby-boldklub-fc-kobenhavn
 URL:https://fck.dk/kamp/21-03-27/lyngby-boldklub-fc-kobenhavn
 TRANSP:OPAQUE
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CATEGORIES:3F Superliga
 LOCATION:Lyngby Stadion
 END:VEVENT
