@@ -10,8 +10,25 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:e38b268ca9d416d12943b687fba89127beecb0dd@fck-kalender
+DTSTAMP:20261228T150053Z
+DTSTART:20270218T140000Z
+DTEND:20270218T160000Z
+SUMMARY:Heart of Midlothian F.C. / Getafe CF vs. F.C. København (UEFA Conf
+ erence League) [tidspunkt ikke bekræftet]
+DESCRIPTION:Hjemmehold: Heart of Midlothian F.C. / Getafe CF\nUdehold: F.C.
+  København\nTurnering: UEFA Conference League\nSpillested: Ikke oplyst\nT
+ V: Ikke oplyst\nOBS: kamptidspunktet er ikke bekræftet. 15:00 er en plads
+ holder.\nKampinfo: https://fck.dk/kamp/18-02-27/heart-midlothian-fc-getafe
+ -cf-fc-kobenhavn
+URL:https://fck.dk/kamp/18-02-27/heart-midlothian-fc-getafe-cf-fc-kobenhavn
+TRANSP:OPAQUE
+STATUS:TENTATIVE
+CATEGORIES:UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
 UID:61b39def783f05dbd78406a1d3635a3fd93fe51f@fck-kalender
-DTSTAMP:20261221T134413Z
+DTSTAMP:20261228T150053Z
 DTSTART:20270221T170000Z
 DTEND:20270221T190000Z
 SUMMARY:F.C. København vs. Viborg FF (3F Superliga)
@@ -31,8 +48,33 @@ TRIGGER:-PT36H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:012c16129bc55dc8c7da5778667b2e6938682803@fck-kalender
+DTSTAMP:20261228T150053Z
+DTSTART:20270225T140000Z
+DTEND:20270225T160000Z
+SUMMARY:F.C. København vs. Heart of Midlothian F.C. / Getafe CF (UEFA Conf
+ erence League) [tidspunkt ikke bekræftet]
+DESCRIPTION:Hjemmehold: F.C. København\nUdehold: Heart of Midlothian F.C. 
+ / Getafe CF\nTurnering: UEFA Conference League\nSpillested: Parken - conne
+ cted by 3\nTV: Ikke oplyst\nOBS: kamptidspunktet er ikke bekræftet. 15:00
+  er en pladsholder.\nHusk at frigive billet senest 36 timer før kampstart
+ .\nKampinfo: https://fck.dk/kamp/25-02-27/fc-kobenhavn-heart-midlothian-fc
+ -getafe-cf
+URL:https://fck.dk/kamp/25-02-27/fc-kobenhavn-heart-midlothian-fc-getafe-cf
+TRANSP:OPAQUE
+STATUS:TENTATIVE
+CATEGORIES:UEFA Conference League
+LOCATION:Parken - connected by 3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Frigiv billet: F.C. København vs. Heart of Midlothian F.C. / G
+ etafe CF
+TRIGGER:-PT36H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:4a3481f4fd405b0cdd49e16e7fe90cab0fb4c7b2@fck-kalender
-DTSTAMP:20261221T134413Z
+DTSTAMP:20261228T150053Z
 DTSTART:20270228T170000Z
 DTEND:20270228T190000Z
 SUMMARY:AGF vs. F.C. København (3F Superliga)
@@ -47,7 +89,7 @@ LOCATION:Ceres Park Vejlby
 END:VEVENT
 BEGIN:VEVENT
 UID:925f1bcee386e5ffabd40b0fd7d1f0391bf04ed7@fck-kalender
-DTSTAMP:20261221T134413Z
+DTSTAMP:20261228T150053Z
 DTSTART:20270307T150000Z
 DTEND:20270307T170000Z
 SUMMARY:F.C. København vs. Randers FC (3F Superliga)
@@ -68,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ea7112e7034ba61d5563e1764a5004c36d81e027@fck-kalender
-DTSTAMP:20261221T134413Z
+DTSTAMP:20261228T150053Z
 DTSTART:20270314T170000Z
 DTEND:20270314T190000Z
 SUMMARY:F.C. København vs. Silkeborg IF (3F Superliga)
@@ -89,7 +131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:37ef1802e2a09142d201977fa4ef7a91e4b56cfd@fck-kalender
-DTSTAMP:20261221T134413Z
+DTSTAMP:20261228T150053Z
 DTSTART:20270321T150000Z
 DTEND:20270321T170000Z
 SUMMARY:Lyngby Boldklub vs. F.C. København (3F Superliga)
